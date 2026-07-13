@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+
+  /* Body -> Altura de la pantalla */
+  height: 100vh;
+
+  /*Centrar horizontal y verticalmente*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(
+    to right,
+    rgba(142, 45, 226, 0.8),
+    rgba(74, 0, 224, 0.8)
+  );
+}
+
+#board {
+  /* | 60px | 60px | 60px | 60px | 60px | */
+  display: grid;
+  grid-template-columns: repeat(5, 80px);
+
+  /* Separación entre casillas */
+  gap: 6px;
+
+  /* Ajusta el tamaño del tablero al contenido */
+  width: max-content;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+
+  background: #222;
+  border-radius: 6px;
+}
+
+.cell.on {
+  background: #ffd000; /* color encendido */
+}
